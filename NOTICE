@@ -1,0 +1,38 @@
+Lounge — an unofficial Apple Music client for Android TV & Google TV
+
+A modified version of AMTV (megarohas) by way of "encore"
+(https://github.com/chris-elric/apple-music-android-tv), MIT License (see LICENSE).
+Copyright (c) 2026 megarohas.
+
+Changed here: profiles, self-update, English and Russian only, new name and artwork,
+Apple's SF Pro fonts removed, tighter network and navigation rules.
+
+Third-party material
+--------------------
+Icons: several glyphs in res/raw/tv_core.js (play, pause, next, previous, shuffle,
+repeat, search, home, settings and others) are based on Material Icons by Google,
+Apache License 2.0: https://github.com/google/material-design-icons/blob/master/LICENSE
+
+assets/web/hls.min.js is hls.js (https://github.com/video-dev/hls.js), Apache License 2.0.
+
+AndroidX Media3 and annotation/collection (The Android Open Source Project) and Guava
+(Google), Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+
+Playback
+--------
+By default tracks are played by Apple's own web player (music.apple.com) with the
+device's Widevine. The settings for Dolby Atmos, Lossless and the native video engine,
+off by default, instead use a player of this app that calls Apple's private playback and
+license endpoints with the signed-in person's own tokens; decryption stays inside the
+device's Widevine. The app contains no decryption keys and saves no music.
+
+Data sent to other services
+---------------------------
+To find lyrics and translations the app sends the track's title and artist, or lyric
+text, to third-party services (among them LRCLIB, lyrics.ovh, Musixmatch, QQ Music,
+NetEase, Kugou, boidu.dev, Google Translate, iTunes Search). They also see the TV's IP address.
+
+Trademarks
+----------
+Apple, Apple Music and Apple ID are trademarks of Apple Inc. This project is not
+affiliated with, authorized or endorsed by Apple Inc.
