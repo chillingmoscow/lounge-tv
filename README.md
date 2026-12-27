@@ -1,37 +1,76 @@
-# Lounge
+<p align="right"><b>Русский</b> · <a href="README.en.md">English</a></p>
 
-Неофициальный клиент Apple Music для Google TV и Android TV. Не связан с Apple и не одобрен ею. Нужна своя подписка Apple Music.
-[English below](#english)
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="images/lounge-dark.svg">
+<img src="images/lounge-light.svg" width="300" alt="Lounge">
+</picture>
+</p>
 
-## Установка прямо на телевизоре
+<p align="center">Неофициальный клиент Apple Music для Google TV и Android TV</p>
 
-Компьютер не нужен. Подходит Google TV и Android TV на Android 10 и новее.
+<p align="center"><img src="images/ru-lyrics.webp" alt="Текст песни на весь экран"></p>
 
-1. Откройте на телевизоре Google Play и установите **Downloader** (разработчик AFTVnews).
-2. Разрешите ему установку приложений: «Настройки → Приложения → Безопасность и ограничения → Неизвестные источники → Downloader».
-   Если такого пункта нет: «Настройки → Система → О устройстве», семь раз нажмите на номер сборки и вернитесь в настройки приложений.
-3. Откройте Downloader и введите в строку адреса:
-   `github.com/chillingmoscow/lounge-tv/releases/latest/download/lounge.apk`
-4. Нажмите «Установить», откройте Lounge и войдите в свой Apple ID.
+<h2 align="center">Установка</h2>
 
-Дальше приложение само предложит новую версию. В первый раз Android спросит разрешение на установку уже для Lounge.
+<p align="center">Прямо на телевизоре, без компьютера. Код для приложения Downloader:</p>
 
-## Что стоит знать
+<h1 align="center">8285020</h1>
 
-- Вход происходит на странице самой Apple внутри приложения.
-- Приложение неофициальное: оно может перестать работать после изменений у Apple.
-- Для поиска текстов и переводов название трека, исполнитель и строки песни отправляются сторонним сервисам.
-- Настройки Dolby Atmos и Lossless выключены по умолчанию. Они включают отдельный плеер, который обращается к закрытым адресам Apple; с ними выше риск поломок и проблем с аккаунтом.
+1. Установите из Google Play приложение **Downloader** (AFTVnews).
+2. Разрешите ему установку: «Настройки → Приложения → Безопасность и ограничения → Неизвестные источники».
+3. Введите в Downloader код **8285020** и нажмите «Установить».
+4. Откройте Lounge и войдите в свой Apple ID.
 
-## English
+Новые версии приложение предложит само.
 
-An unofficial Apple Music client for Google TV and Android TV (Android 10+). Not affiliated with or endorsed by Apple. You need your own Apple Music subscription.
+<details>
+<summary>Нет пункта «Неизвестные источники»</summary>
+<br>
 
-Install from the TV itself: get **Downloader** (by AFTVnews) from Google Play, allow it to install unknown apps in the TV settings, open
-`github.com/chillingmoscow/lounge-tv/releases/latest/download/lounge.apk` in it, and install. The app offers its own updates.
+Откройте «Настройки → Система → О устройстве», семь раз нажмите на номер сборки и вернитесь в настройки приложений.
 
-The app is unofficial and may stop working when Apple changes things. To find lyrics and translations it sends the track title, artist and lyric lines to third-party services. The Dolby Atmos and Lossless settings are off by default: they use a separate player calling Apple's private endpoints, with a higher risk of breakage and account trouble.
+</details>
 
-## Credits
+<details>
+<summary>Полный адрес вместо кода</summary>
+<br>
 
-A modified version of [encore](https://github.com/chris-elric/apple-music-android-tv), based on AMTV by megarohas. MIT License, see `LICENSE` and `NOTICE`.
+```
+github.com/chillingmoscow/lounge-tv/releases/latest/download/lounge.apk
+```
+
+</details>
+
+<h2 align="center">Что внутри</h2>
+
+<table>
+<tr>
+<td width="50%"><img src="images/ru-browse.webp" alt="Обзор"></td>
+<td width="50%"><img src="images/ru-profiles.webp" alt="Профили"></td>
+</tr>
+<tr>
+<td align="center"><b>Обзор</b><br>Новинки, радио, медиатека</td>
+<td align="center"><b>Профили</b><br>У каждого свой Apple ID</td>
+</tr>
+<tr>
+<td width="50%"><img src="images/ru-menu.webp" alt="Всё под рукой"></td>
+<td width="50%"><img src="images/ru-search.webp" alt="Поиск"></td>
+</tr>
+<tr>
+<td align="center"><b>Всё под рукой</b><br>Удерживайте OK на песне</td>
+<td align="center"><b>Поиск</b><br>Буквы в одну строку</td>
+</tr>
+</table>
+
+<h2 align="center">Что стоит знать</h2>
+
+- Нужны своя подписка Apple Music и телевизор на Android 10 или новее.
+- Вход происходит на странице самой Apple.
+- Приложение неофициальное и может перестать работать после изменений у Apple.
+- Для поиска текстов и переводов название трека, исполнитель и строки песни отправляются сторонним сервисам. Список в [NOTICE](NOTICE).
+- Dolby Atmos и Lossless выключены по умолчанию. Они включают отдельный плеер, который обращается к закрытым адресам Apple: с ними выше риск поломок и проблем с аккаунтом.
+
+---
+
+<sub>Lounge не связан с Apple и не одобрен ею. Apple, Apple Music и Apple ID — товарные знаки Apple Inc. Артисты, песни и обложки на снимках вымышлены. Изменённая версия <a href="https://github.com/chris-elric/apple-music-android-tv">encore</a> на основе AMTV (megarohas). Лицензия MIT: <a href="LICENSE">LICENSE</a>, <a href="NOTICE">NOTICE</a>.</sub>
