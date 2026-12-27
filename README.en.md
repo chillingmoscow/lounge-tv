@@ -69,6 +69,7 @@ github.com/chillingmoscow/lounge-tv/releases/latest/download/lounge.apk
 - You sign in on Apple’s own page.
 - The app is unofficial and may stop working when Apple changes things.
 - To find lyrics and translations, the track title, artist and lyric lines are sent to third-party services, listed in [NOTICE](NOTICE).
+- “Report a Problem” sends the developer the TV model, the version and a technical log, and only when you choose it. It holds no passwords, sign-in keys or song titles.
 - Dolby Atmos is off by default. It uses a separate player that calls Apple’s private endpoints, with a higher risk of breakage and account trouble.
 
 ---
