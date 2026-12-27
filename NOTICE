@@ -9,7 +9,7 @@ Apple's SF Pro fonts removed, tighter network and navigation rules.
 
 Third-party material
 --------------------
-Icons: several glyphs in res/raw/tv_core.js (play, pause, next, previous, shuffle,
+Icons: several glyphs in res/raw/tv_icons.js (play, pause, next, previous, shuffle,
 repeat, search, home, settings and others) are based on Material Icons by Google,
 Apache License 2.0: https://github.com/google/material-design-icons/blob/master/LICENSE
 
@@ -21,7 +21,7 @@ AndroidX Media3 and annotation/collection (The Android Open Source Project) and 
 Playback
 --------
 By default tracks are played by Apple's own web player (music.apple.com) with the
-device's Widevine. The settings for Dolby Atmos, Lossless and the native video engine,
+device's Widevine. The settings for Dolby Atmos, 64 kbps audio and the native video engine,
 off by default, instead use a player of this app that calls Apple's private playback and
 license endpoints with the signed-in person's own tokens; decryption stays inside the
 device's Widevine. The app contains no decryption keys and saves no music.

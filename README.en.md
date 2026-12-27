@@ -54,14 +54,30 @@ github.com/chillingmoscow/lounge-tv/releases/latest/download/lounge.apk
 <td align="center"><b>Profiles</b><br>Everyone has their own Apple ID</td>
 </tr>
 <tr>
+<td width="50%"><img src="images/en-translation.webp" alt="Translation"></td>
+<td width="50%"><img src="images/en-timer.webp" alt="Sleep Timer"></td>
+</tr>
+<tr>
+<td align="center"><b>Translation</b><br>Under every line of the song</td>
+<td align="center"><b>Sleep Timer</b><br>For a set time or until the song ends</td>
+</tr>
+<tr>
 <td width="50%"><img src="images/en-menu.webp" alt="Everything at hand"></td>
 <td width="50%"><img src="images/en-search.webp" alt="Search"></td>
 </tr>
 <tr>
 <td align="center"><b>Everything at hand</b><br>Hold OK on a song</td>
-<td align="center"><b>Search</b><br>All the letters in one row</td>
+<td align="center"><b>Search</b><br>By voice or letter by letter</td>
 </tr>
 </table>
+
+- **Lyrics.** Lit word by word where the song has timing for it. Translation, romanization and a time shift.
+- **Player.** Queue, repeat, song credits, full-screen cover. Music can keep playing in the background.
+- **Radio and videos.** Live radio and stations from any song. Music videos with subtitles and a choice of quality.
+- **Library.** Favorites and playlists: add a song or an album, start a new one. Search inside an album or a playlist.
+- **Sound.** AAC at 256 kbps, or 64 to save data. Dolby Atmos if you want it.
+- **Speed.** Effects get lighter by themselves on slower TVs.
+- **Languages.** English and Russian.
 
 <h2 align="center">Good to know</h2>
 
@@ -70,7 +86,7 @@ github.com/chillingmoscow/lounge-tv/releases/latest/download/lounge.apk
 - The app is unofficial and may stop working when Apple changes things.
 - To find lyrics and translations, the track title, artist and lyric lines are sent to third-party services, listed in [NOTICE](NOTICE).
 - “Report a Problem” sends the developer the TV model, the version and a technical log, and only when you choose it. It holds no passwords, sign-in keys or song titles.
-- Dolby Atmos is off by default. It uses a separate player that calls Apple’s private endpoints, with a higher risk of breakage and account trouble.
+- Dolby Atmos and the 64 kbps quality are off by default. They use a separate player that calls Apple’s private endpoints, with a higher risk of breakage and account trouble.
 
 ---
 
