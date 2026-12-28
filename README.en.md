@@ -46,6 +46,14 @@ github.com/chillingmoscow/lounge-tv/releases/latest/download/lounge.apk
 
 <table>
 <tr>
+<td width="50%"><img src="images/en-home.webp" alt="Home"></td>
+<td width="50%"><img src="images/en-picture.webp" alt="Artwork Mode"></td>
+</tr>
+<tr>
+<td align="center"><b>Home</b><br>Resume from the same second, plus quick access</td>
+<td align="center"><b>Artwork Mode</b><br>The cover on the whole screen and a clock</td>
+</tr>
+<tr>
 <td width="50%"><img src="images/en-browse.webp" alt="Browse"></td>
 <td width="50%"><img src="images/en-profiles.webp" alt="Profiles"></td>
 </tr>
@@ -72,7 +80,7 @@ github.com/chillingmoscow/lounge-tv/releases/latest/download/lounge.apk
 </table>
 
 - **Lyrics.** Lit word by word where the song has timing for it. Translation, romanization and a time shift.
-- **Player.** Queue, repeat, song credits, full-screen cover. Music can keep playing in the background.
+- **Player.** Queue, repeat, song credits, full-screen cover. Skipping fades softly from song to song. Music can keep playing in the background.
 - **Radio and videos.** Live radio and stations from any song. Music videos with subtitles and a choice of quality.
 - **Library.** Favorites and playlists: add a song or an album, start a new one. Search inside an album or a playlist.
 - **Sound.** AAC at 256 kbps, or 64 to save data. Dolby Atmos if you want it.
